@@ -1,0 +1,3822 @@
+[{
+  "_id": {
+    "$oid": "67bca4fe28e78b97e94c28ca"
+  },
+  "name": "Motors",
+  "desc": "Category for all Motor based Products.",
+  "childIDs": [
+    {
+      "$oid": "67bcaa43a32089bedb69b5e6"
+    },
+    {
+      "$oid": "67bcac4a8261e1c77a1a5945"
+    },
+    {
+      "$oid": "67bcac658261e1c77a1a594a"
+    },
+    {
+      "$oid": "67bcac788261e1c77a1a594f"
+    },
+    {
+      "$oid": "67bcac888261e1c77a1a5954"
+    },
+    {
+      "$oid": "67bcacce8261e1c77a1a5959"
+    },
+    {
+      "$oid": "67c1477d4c3bbf2b801f5a5e"
+    }
+  ],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-24T16:57:34.728Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-28T05:29:22.367Z"
+  },
+  "__v": 14,
+  "banner": "https://red-advisory-coyote-47.mypinata.cloud/ipfs/bafybeiennymwwfv253jvmqivasbidn36erjikoe6gjdfixs3uggugwv3be",
+  "icon": "https://firebasestorage.googleapis.com/v0/b/dealdome-12a90.firebasestorage.app/o/icons%2Fcar-front.svg?alt=media&token=a3c849c9-0376-4821-a3f1-f82467b90cac",
+  "image": "https://img.freepik.com/free-psd/car-wash-detailing-service-facebook-cover-post-banner-template_106176-4957.jpg?t=st=1739455302~exp=1739458902~hmac=b35e4b876bbc516c33cd0d2b6c93e4c4a7ba881705875aebf19fb472369f21e0&w=1380"
+},
+{
+  "_id": {
+    "$oid": "67bcaa43a32089bedb69b5e6"
+  },
+  "parentID": "67bca4fe28e78b97e94c28ca",
+  "name": "Cars",
+  "desc": "Category for purchasing cars.",
+  "icon": "https://example.com/icons/car.png",
+  "banner": "https://example.com/banners/car.png",
+  "image": "https://example.com/images/car.png",
+  "fields": {
+    "make": {
+      "type": "searchableDropdown",
+      "default": "",
+      "optionalArray": [
+        "aston martin",
+        "audi",
+        "bmw",
+        "mercedes-benz"
+      ]
+    },
+    "model": {
+      "type": "searchableDropdown",
+      "default": "",
+      "optionalArray": [
+        "astron martin DBS ",
+        "astron martin virage",
+        "astron martin zagato",
+        "astron martin lagonda",
+        "audi r8",
+        "audi q5",
+        "audi a6",
+        "audi a7",
+        "bmw m5",
+        "bmw m8",
+        "bmw m1",
+        "bmw m4",
+        "mercedes-benz GT",
+        "mercedes-benz s class",
+        "mercedes-benz c class",
+        "mercedes-benz 190"
+      ]
+    },
+    "variant_trim": {
+      "type": "searchableDropdown",
+      "default": "",
+      "optionalArray": [
+        "astron martin DBS superleggera",
+        "astron martin DBS ultimate edition",
+        "astron martin virage grand tourer",
+        "astron martin virage luxury pack",
+        "audi r8 v10 performance",
+        "audi r8 RWS edition",
+        "audi q5 premium plus",
+        "audi q5 black optics",
+        "bmw m5 competition",
+        "bmw m5 executive package",
+        "bmw m8 gran coupe",
+        "bmw m8 first edition",
+        "mercedes-benz GT AMG GT r pro",
+        "mercedes-benz GT night edition",
+        "mercedes-benz s class maybach edition",
+        "mercedes-benz s class 4MATIC+",
+        ""
+      ]
+    },
+    "region_gcc_specs": {
+      "type": "selectableTabs",
+      "default": "",
+      "optionalArray": [
+        "GCC specs",
+        "american specs",
+        "japanese specs",
+        "canadian specs",
+        "chinese specs",
+        "other"
+      ]
+    },
+    "model_year": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "2000",
+        "2001",
+        "2002",
+        "2003",
+        "2004",
+        "2005",
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ]
+    },
+    "mileage": {
+      "type": "int",
+      "default": 0
+    },
+    "body_type": {
+      "type": "searchableDropdown",
+      "default": "",
+      "optionalArray": [
+        "SUV",
+        "Sedan",
+        "Coupe",
+        "Hatchback",
+        "Convertible",
+        "Pickup Truck",
+        "Wagon",
+        "Van"
+      ]
+    },
+    "exterior_color": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "blue",
+        "black",
+        "white",
+        "red"
+      ]
+    },
+    "interior_color": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "beige",
+        "matte",
+        "wooden finish"
+      ]
+    },
+    "no_of_cylinders": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "3",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "Electric"
+      ]
+    },
+    "engine_cc_liters": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "1.6L",
+        "2.0L",
+        "2.5L",
+        "3.0L",
+        "4.0L",
+        "5.0L",
+        "6.2L",
+        "electric"
+      ]
+    },
+    "fuel_type": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "Petrol",
+        "Diesel",
+        "Hybrid",
+        "Electric",
+        "CNG"
+      ]
+    },
+    "transmission_type": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "Manual",
+        "Automatic"
+      ]
+    },
+    "condition": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "Used",
+        "New",
+        "Certified Preowned"
+      ]
+    },
+    "sellers_comments": {
+      "type": "text",
+      "default": ""
+    },
+    "features": {
+      "type": "checkboxes",
+      "default": [],
+      "optionalArray": [
+        "Sunroof",
+        "Leather Seats",
+        "Navigation",
+        "Bluetooth",
+        "Backup Camera",
+        "Parking Sensors",
+        "Cruise Control",
+        "Keyless Entry",
+        "Alloy Wheels",
+        "Premium Sound System"
+      ]
+    },
+    "warranty": {
+      "type": "dropdown",
+      "default": "No",
+      "optionalArray": [
+        "Yes",
+        "No",
+        "1 Month",
+        "3 Months",
+        "6 Months",
+        "1 Year",
+        "2 Years",
+        "3 Years",
+        "5 Years"
+      ]
+    }
+  },
+  "childIDs": [
+    {
+      "$oid": "67bcab9c8261e1c77a1a593e"
+    }
+  ],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-24T17:20:03.138Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-24T17:25:49.032Z"
+  },
+  "__v": 1
+},
+{
+  "_id": {
+    "$oid": "67bcab9c8261e1c77a1a593e"
+  },
+  "parentID": "67bcaa43a32089bedb69b5e6",
+  "name": "Car Rental",
+  "desc": "Category for renting cars.",
+  "icon": "https://example.com/icons/car_rental.png",
+  "banner": "https://example.com/banners/car_rental.png",
+  "image": "https://example.com/images/car_rental.png",
+  "fields": {
+    "make": {
+      "type": "searchableDropdown",
+      "default": "",
+      "optionalArray": []
+    },
+    "model": {
+      "type": "searchableDropdown",
+      "default": "",
+      "optionalArray": []
+    },
+    "variant_trim": {
+      "type": "searchableDropdown",
+      "default": "",
+      "optionalArray": []
+    },
+    "region_gcc_specs": {
+      "type": "selectableTabs",
+      "default": "",
+      "optionalArray": []
+    },
+    "model_year": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": []
+    },
+    "mileage": {
+      "type": "selection",
+      "default": 0
+    },
+    "body_type": {
+      "type": "searchableDropdown",
+      "default": "",
+      "optionalArray": [
+        "SUV",
+        "Sedan",
+        "Coupe",
+        "Hatchback",
+        "Convertible",
+        "Pickup Truck",
+        "Wagon",
+        "Van"
+      ]
+    },
+    "exterior_color": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": []
+    },
+    "interior_color": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": []
+    },
+    "no_of_cylinders": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "3",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "Electric"
+      ]
+    },
+    "engine_cc_liters": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": []
+    },
+    "fuel_type": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "Petrol",
+        "Diesel",
+        "Hybrid",
+        "Electric",
+        "CNG"
+      ]
+    },
+    "transmission_type": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "Manual",
+        "Automatic"
+      ]
+    },
+    "condition": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "Used",
+        "New",
+        "Certified Preowned"
+      ]
+    },
+    "sellers_comments": {
+      "type": "text",
+      "default": ""
+    },
+    "features": {
+      "type": "checkboxes",
+      "default": [],
+      "optionalArray": [
+        "Sunroof",
+        "Leather Seats",
+        "Navigation",
+        "Bluetooth",
+        "Backup Camera",
+        "Parking Sensors",
+        "Cruise Control",
+        "Keyless Entry",
+        "Alloy Wheels",
+        "Premium Sound System"
+      ]
+    },
+    "warranty": {
+      "type": "dropdown",
+      "default": "No",
+      "optionalArray": [
+        "Yes",
+        "No",
+        "1 Month",
+        "3 Months",
+        "6 Months",
+        "1 Year",
+        "2 Years",
+        "3 Years",
+        "5 Years"
+      ]
+    },
+    "rent_for_1_day": {
+      "type": "int",
+      "default": 0
+    },
+    "rent_for_1_day_km_limit": {
+      "type": "dropdown",
+      "default": "200KM",
+      "optionalArray": [
+        "200KM",
+        "250KM"
+      ]
+    },
+    "rent_for_1_week": {
+      "type": "int",
+      "default": 0
+    },
+    "rent_for_1_week_km_limit": {
+      "type": "dropdown",
+      "default": "200KM",
+      "optionalArray": [
+        "200KM",
+        "250KM"
+      ]
+    },
+    "rent_for_months": {
+      "type": "int",
+      "default": 0
+    },
+    "rent_for_months_km_limit": {
+      "type": "dropdown",
+      "default": "200KM",
+      "optionalArray": [
+        "200KM",
+        "250KM"
+      ]
+    },
+    "minimum_age_requirement": {
+      "type": "int",
+      "default": 18
+    },
+    "emirates_id_passport_requirement": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "Emirates ID",
+        "Passport",
+        "Both"
+      ]
+    }
+  },
+  "childIDs": [],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-24T17:25:49.081Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-24T17:25:49.081Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67bcac4a8261e1c77a1a5945"
+  },
+  "parentID": "67bca4fe28e78b97e94c28ca",
+  "name": "Motorcycles",
+  "desc": "Category for all motorcycles.",
+  "icon": "https://example.com/icons/motorcycle.png",
+  "banner": "https://example.com/banners/motorcycle.png",
+  "image": "https://example.com/images/motorcycle.png",
+  "fields": [
+    {
+      "name": "type",
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "Standard",
+        "Cruiser",
+        "Sport",
+        "Touring",
+        "Off-Road",
+        "Scooter",
+        "Electric",
+        "Dual-Sport",
+        "Moped"
+      ]
+    },
+    "make": {
+      "type": "searchableDropdown",
+      "default": "",
+      "optionalArray": []
+    },
+    "model": {
+      "type": "searchableDropdown",
+      "default": "",
+      "optionalArray": []
+    },
+    "model_year": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": []
+    },
+    "variant_trim": {
+      "type": "searchableDropdown",
+      "default": "",
+      "optionalArray": []
+    },
+    "engine_size": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": []
+    },
+    "number_of_wheels": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "2",
+        "3"
+      ]
+    },
+    "cooling_system": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "Air Cooled",
+        "Liquid Cooled"
+      ]
+    },
+    "braking_system": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "ABS",
+        "Disc Brakes",
+        "Drum Brakes"
+      ]
+    },
+    "fuel_type": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "Petrol",
+        "Diesel",
+        "Electric"
+      ]
+    },
+    "condition": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "Used",
+        "New",
+        "Certified Preowned"
+      ]
+    },
+    "features": {
+      "type": "checkboxes",
+      "default": [],
+      "optionalArray": [
+        "ABS",
+        "Traction Control",
+        "Cruise Control",
+        "Windshield",
+        "Saddlebags",
+        "LED Lights"
+      ]
+    },
+    "sellers_comments": {
+      "type": "text",
+      "default": ""
+    },
+    "warranty": {
+      "type": "dropdown",
+      "default": "No",
+      "optionalArray": [
+        "Yes",
+        "No",
+        "1 Month",
+        "3 Months",
+        "6 Months",
+        "1 Year",
+        "2 Years",
+        "3 Years",
+        "5 Years"
+      ]
+    }
+  ],
+  "childIDs": [],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-24T17:28:43.031Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-24T17:28:43.031Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67bcac658261e1c77a1a594a"
+  },
+  "parentID": "67bca4fe28e78b97e94c28ca",
+  "name": "Heavy Vehicles",
+  "desc": "Category for heavy vehicles like trucks, buses, and construction equipment.",
+  "icon": "https://example.com/icons/heavy_vehicle.png",
+  "banner": "https://example.com/banners/heavy_vehicle.png",
+  "image": "https://example.com/images/heavy_vehicle.png",
+  "fields": {
+    "type": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "Truck",
+        "Bus",
+        "Construction",
+        "Trailer",
+        "Tractor",
+        "Forklift",
+        "Crane",
+        "Excavator",
+        "Bulldozer"
+      ]
+    },
+    "make": {
+      "type": "searchableDropdown",
+      "default": "",
+      "optionalArray": []
+    },
+    "model": {
+      "type": "searchableDropdown",
+      "default": "",
+      "optionalArray": []
+    },
+    "model_year": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": []
+    },
+    "variant_trim": {
+      "type": "searchableDropdown",
+      "default": "",
+      "optionalArray": []
+    },
+    "engine_size": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": []
+    },
+    "number_of_wheels": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14",
+        "16",
+        "18+"
+      ]
+    },
+    "transmission_type": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "Manual",
+        "Automatic",
+        "AMT"
+      ]
+    },
+    "fuel_type": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "Diesel",
+        "Electric",
+        "Hybrid",
+        "CNG"
+      ]
+    },
+    "gross_vehicle_weight": {
+      "type": "int",
+      "default": 0
+    },
+    "payload_capacity": {
+      "type": "int",
+      "default": 0
+    },
+    "mileage": {
+      "type": "selection",
+      "default": 0
+    },
+    "exterior_color": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": []
+    },
+    "interior_color": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": []
+    },
+    "features": {
+      "type": "checkboxes",
+      "default": [],
+      "optionalArray": [
+        "AC",
+        "Power Steering",
+        "Navigation",
+        "Air Suspension",
+        "ABS",
+        "Retarder",
+        "Cruise Control"
+      ]
+    },
+    "condition": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "New",
+        "Used",
+        "Certified Preowned"
+      ]
+    },
+    "sellers_comments": {
+      "type": "text",
+      "default": ""
+    },
+    "warranty": {
+      "type": "dropdown",
+      "default": "No",
+      "optionalArray": [
+        "Yes",
+        "No",
+        "1 Month",
+        "3 Months",
+        "6 Months",
+        "1 Year",
+        "2 Years",
+        "3 Years",
+        "5 Years"
+      ]
+    }
+  },
+  "childIDs": [],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-24T17:29:09.950Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-24T17:29:09.950Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67bcac788261e1c77a1a594f"
+  },
+  "parentID": "67bca4fe28e78b97e94c28ca",
+  "name": "Auto Parts & Accessories",
+  "desc": "Category for auto parts and accessories.",
+  "icon": "https://example.com/icons/auto_parts.png",
+  "banner": "https://example.com/banners/auto_parts.png",
+  "image": "https://example.com/images/auto_parts.png",
+  "fields": {
+    "main_category": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "Cars Parts",
+        "Motorcycle Parts",
+        "Boat Parts",
+        "Heavy Vehicle Parts"
+      ]
+    },
+    "sub_category": {
+      "type": "searchableDropdown",
+      "default": "",
+      "optionalArray": []
+    },
+    "part_name": {
+      "type": "text",
+      "default": ""
+    },
+    "oem_part_number": {
+      "type": "text",
+      "default": ""
+    },
+    "condition": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "New",
+        "Used",
+        "Refurbished"
+      ]
+    },
+    "warranty": {
+      "type": "dropdown",
+      "default": "No",
+      "optionalArray": [
+        "Yes",
+        "No",
+        "30 Days",
+        "90 Days",
+        "1 Year"
+      ]
+    },
+    "sellers_comments": {
+      "type": "text",
+      "default": ""
+    },
+    "price": {
+      "type": "int",
+      "default": 0
+    },
+    "location_emirate": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "Abu Dhabi",
+        "Dubai",
+        "Sharjah",
+        "Ajman",
+        "Umm Al Quwain",
+        "Ras Al Khaimah",
+        "Fujairah"
+      ]
+    },
+    "location_city": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": []
+    },
+    "location_area": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": []
+    }
+  },
+  "childIDs": [],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-24T17:29:28.744Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-24T17:29:28.744Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67bcac888261e1c77a1a5954"
+  },
+  "parentID": "67bca4fe28e78b97e94c28ca",
+  "name": "Boats",
+  "desc": "Category for boats.",
+  "icon": "https://example.com/icons/boat.png",
+  "banner": "https://example.com/banners/boat.png",
+  "image": "https://example.com/images/boat.png",
+  "fields": {
+    "usage_type": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "Leisure",
+        "Fishing",
+        "Racing",
+        "Commercial",
+        "Watersports"
+      ]
+    },
+    "type": {
+      "type": "searchableDropdown",
+      "default": "",
+      "optionalArray": []
+    },
+    "model_year": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": []
+    },
+    "length": {
+      "type": "int",
+      "default": 0
+    },
+    "condition": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "New",
+        "Used",
+        "Certified Pre-Owned"
+      ]
+    },
+    "engine_type": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "Inboard",
+        "Outboard",
+        "Sterndrive",
+        "Jet Drive",
+        "None"
+      ]
+    },
+    "engine_power": {
+      "type": "int",
+      "default": 0
+    },
+    "fuel_type": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "Diesel",
+        "Petrol",
+        "Hybrid",
+        "Electric"
+      ]
+    },
+    "color": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": []
+    },
+    "sellers_comments": {
+      "type": "text",
+      "default": ""
+    },
+    "warranty": {
+      "type": "dropdown",
+      "default": "No",
+      "optionalArray": [
+        "Yes",
+        "No",
+        "1 Month",
+        "3 Months",
+        "6 Months",
+        "1 Year",
+        "2 Years",
+        "3 Years",
+        "5 Years"
+      ]
+    }
+  },
+  "childIDs": [],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-24T17:29:44.570Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-24T17:29:44.570Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67bcacce8261e1c77a1a5959"
+  },
+  "parentID": "67bca4fe28e78b97e94c28ca",
+  "name": "Number Plates",
+  "desc": "Category for number plates.",
+  "icon": "https://example.com/icons/number_plate.png",
+  "banner": "https://example.com/banners/number_plate.png",
+  "image": "https://example.com/images/number_plate.png",
+  "fields": {
+    "emirate": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "Dubai",
+        "Abu Dhabi",
+        "Sharjah",
+        "Ajman",
+        "Umm Al Quwain",
+        "Ras Al Khaimah",
+        "Fujairah"
+      ]
+    },
+    "plate_code": {
+      "type": "searchableDropdown",
+      "default": "",
+      "optionalArray": []
+    },
+    "plate_number": {
+      "type": "int",
+      "default": 0
+    },
+    "plate_type": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "Private",
+        "Commercial",
+        "Motorcycle",
+        "Classic",
+        "Taxi",
+        "Government"
+      ]
+    }
+  },
+  "childIDs": [],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-24T17:30:55.036Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-24T17:30:55.036Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67bea10e43cd530c89aa9cfa"
+  },
+  "name": "electronics",
+  "desc": "electronics desc",
+  "icon": "https://firebasestorage.googleapis.com/v0/b/dealdome-12a90.firebasestorage.app/o/icons%2Fwashing-machine.svg?alt=media&token=a91eca58-63ad-4949-86a7-e93ae86c1f7d",
+  "banner": "",
+  "image": "",
+  "fields": {},
+  "childIDs": [
+    {
+      "$oid": "67beb34643cd530c89aa9e94"
+    },
+    {
+      "$oid": "67beb40543cd530c89aa9eaa"
+    },
+    {
+      "$oid": "67beb4d243cd530c89aa9ec2"
+    },
+    {
+      "$oid": "67beb55343cd530c89aa9ed6"
+    },
+    {
+      "$oid": "67beb5d443cd530c89aa9ee6"
+    }
+  ],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-26T05:05:18.064Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-26T06:33:56.427Z"
+  },
+  "__v": 7
+},
+{
+  "_id": {
+    "$oid": "67beb34643cd530c89aa9e94"
+  },
+  "parentID": "67bea10e43cd530c89aa9cfa",
+  "name": "mobile phones & tablets",
+  "desc": "description for mobile phones & tablets",
+  "icon": "",
+  "banner": "",
+  "image": "",
+  "fields": {
+    "brand": {
+      "type": "searchableDropdown",
+      "default": "",
+      "optionalArray": [
+        "apple",
+        "google",
+        "samsung",
+        "vivo",
+        "huawei",
+        "motorola",
+        "xiamoi",
+        "iqoo",
+        "oppo"
+      ]
+    },
+    "storage_capacity": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "64GB",
+        "128GB",
+        "256GB",
+        "512GB",
+        "1TB",
+        "other"
+      ]
+    },
+    "RAM": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "4GB",
+        "8GB",
+        "12GB",
+        "16GB",
+        "32GB",
+        "other"
+      ]
+    },
+    "battery_health": {
+      "type": "int",
+      "default": "",
+      "optionalArray": []
+    }
+  },
+  "childIDs": [],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-26T06:23:02.883Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-26T06:23:02.883Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67beb40543cd530c89aa9eaa"
+  },
+  "parentID": "67bea10e43cd530c89aa9cfa",
+  "name": "laptops & computers",
+  "desc": "description",
+  "icon": "",
+  "banner": "",
+  "image": "",
+  "fields": {
+    "brand": {
+      "type": "searchableDropdown",
+      "default": "",
+      "optionalArray": [
+        "apple",
+        "acer",
+        "asus",
+        "HP",
+        "dell",
+        "gigabyte",
+        "MSI",
+        "colorful"
+      ]
+    },
+    "processor_type": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "intel",
+        "AMD",
+        "other"
+      ]
+    },
+    "RAM": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "8GB",
+        "16GB",
+        "32GB",
+        "64GB",
+        "other"
+      ]
+    },
+    "storage_type": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "SSD",
+        "HDD"
+      ]
+    }
+  },
+  "childIDs": [],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-26T06:26:13.683Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-26T06:26:13.683Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67beb4d243cd530c89aa9ec2"
+  },
+  "parentID": "67bea10e43cd530c89aa9cfa",
+  "name": "TV's & home entertainment",
+  "desc": "description",
+  "icon": "",
+  "banner": "",
+  "image": "",
+  "fields": {
+    "screen_type": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "LED",
+        "OLED",
+        "QLED",
+        "IPS",
+        "VA",
+        "TS",
+        "other"
+      ]
+    },
+    "resolution": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "HD",
+        "FULL HD",
+        "2k",
+        "4k",
+        "8k"
+      ]
+    },
+    "smart_TV": {
+      "type": "checkboxes",
+      "default": "",
+      "optionalArray": [
+        "yes",
+        "no"
+      ]
+    }
+  },
+  "childIDs": [],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-26T06:29:38.434Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-26T06:29:38.434Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67beb55343cd530c89aa9ed6"
+  },
+  "parentID": "67bea10e43cd530c89aa9cfa",
+  "name": "cameras & photography",
+  "desc": "description",
+  "icon": "",
+  "banner": "",
+  "image": "",
+  "fields": {
+    "megapixles": {
+      "type": "int",
+      "default": "",
+      "optionalArray": []
+    },
+    "lens_included": {
+      "type": "switch",
+      "default": "",
+      "optionalArray": []
+    }
+  },
+  "childIDs": [],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-26T06:31:47.115Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-26T06:31:47.115Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67beb5d443cd530c89aa9ee6"
+  },
+  "parentID": "67bea10e43cd530c89aa9cfa",
+  "name": "gaming consoles & accessories",
+  "desc": "description",
+  "icon": "",
+  "banner": "",
+  "image": "",
+  "fields": {
+    "console_type": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "playStation",
+        "xbox",
+        "nintendo switch",
+        "PC",
+        "other"
+      ]
+    },
+    "storage_capacity": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "500GB",
+        "1TB",
+        "2TB",
+        "other"
+      ]
+    },
+    "included_accessories": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    }
+  },
+  "childIDs": [],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-26T06:33:56.441Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-26T06:33:56.441Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67beb63a43cd530c89aa9f0a"
+  },
+  "name": "home & kitchen",
+  "desc": "description",
+  "icon": "https://firebasestorage.googleapis.com/v0/b/dealdome-12a90.firebasestorage.app/o/icons%2Fhouse.svg?alt=media&token=8068812e-3412-4aaf-a142-6d885313883d",
+  "banner": "",
+  "image": "",
+  "fields": {},
+  "childIDs": [
+    {
+      "$oid": "67bf272a43cd530c89aaa7c2"
+    },
+    {
+      "$oid": "67bf69dc5ee7ca20a89ccbfa"
+    },
+    {
+      "$oid": "67bf69f85ee7ca20a89ccc24"
+    },
+    {
+      "$oid": "67bf6a095ee7ca20a89ccc2c"
+    },
+    {
+      "$oid": "67bf6a1a5ee7ca20a89ccc32"
+    },
+    {
+      "$oid": "67bf6a2e5ee7ca20a89ccc3a"
+    },
+    {
+      "$oid": "67bf6a375ee7ca20a89ccc40"
+    },
+    {
+      "$oid": "67bf6a425ee7ca20a89ccc48"
+    },
+    {
+      "$oid": "67bf6a4b5ee7ca20a89ccc4e"
+    },
+    {
+      "$oid": "67bf6a565ee7ca20a89ccc54"
+    },
+    {
+      "$oid": "67bf6a5e5ee7ca20a89ccc5c"
+    },
+    {
+      "$oid": "67bf6a6a5ee7ca20a89ccc62"
+    },
+    {
+      "$oid": "67bf6a735ee7ca20a89ccc68"
+    }
+  ],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-26T06:35:38.617Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-26T19:24:35.828Z"
+  },
+  "__v": 19
+},
+{
+  "_id": {
+    "$oid": "67bf272a43cd530c89aaa7c2"
+  },
+  "parentID": "67beb63a43cd530c89aa9f0a",
+  "name": "home decor",
+  "desc": "description",
+  "icon": "",
+  "banner": "",
+  "image": "",
+  "fields": {
+    "title": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_images": {
+      "type": "image",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_number": {
+      "type": "int",
+      "default": "",
+      "optionalArray": [],
+      "secureInput": true
+    },
+    "brand": {
+      "type": "text",
+      "default": "",
+      "optionalArray": [],
+      "isOptional": true
+    },
+    "price": {
+      "type": "int",
+      "default": "",
+      "optionalArray": []
+    },
+    "description": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "age": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "1 month",
+        "6 months",
+        " 1 year",
+        "2 years",
+        "3 years",
+        "4 years",
+        "5+ years"
+      ]
+    },
+    "usage": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "never used",
+        "used once",
+        "light usage",
+        "normal usage",
+        "heavy usage"
+      ]
+    },
+    "condition": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "excellent",
+        "good",
+        "average",
+        "poor"
+      ]
+    },
+    "location": {
+      "type": "location",
+      "default": "",
+      "optionalArray": []
+    }
+  },
+  "childIDs": [],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-26T14:37:30.407Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-26T14:37:30.407Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67bf69dc5ee7ca20a89ccbfa"
+  },
+  "parentID": "67beb63a43cd530c89aa9f0a",
+  "name": "furniture",
+  "desc": "description",
+  "icon": "",
+  "banner": "",
+  "image": "",
+  "fields": {
+    "title": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_images": {
+      "type": "image",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_number": {
+      "type": "int",
+      "default": "",
+      "optionalArray": [],
+      "secureInput": true
+    },
+    "brand": {
+      "type": "text",
+      "default": "",
+      "optionalArray": [],
+      "isOptional": true
+    },
+    "price": {
+      "type": "int",
+      "default": "",
+      "optionalArray": []
+    },
+    "description": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "age": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "1 month",
+        "6 months",
+        " 1 year",
+        "2 years",
+        "3 years",
+        "4 years",
+        "5+ years"
+      ]
+    },
+    "usage": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "never used",
+        "used once",
+        "light usage",
+        "normal usage",
+        "heavy usage"
+      ]
+    },
+    "condition": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "excellent",
+        "good",
+        "average",
+        "poor"
+      ]
+    },
+    "location": {
+      "type": "location",
+      "default": "",
+      "optionalArray": []
+    }
+  },
+  "childIDs": [],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-26T19:22:04.331Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-26T19:22:04.331Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67bf69f85ee7ca20a89ccc24"
+  },
+  "parentID": "67beb63a43cd530c89aa9f0a",
+  "name": "bedding & bath accessories",
+  "desc": "description",
+  "icon": "",
+  "banner": "",
+  "image": "",
+  "fields": {
+    "title": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_images": {
+      "type": "image",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_number": {
+      "type": "int",
+      "default": "",
+      "optionalArray": [],
+      "secureInput": true
+    },
+    "brand": {
+      "type": "text",
+      "default": "",
+      "optionalArray": [],
+      "isOptional": true
+    },
+    "price": {
+      "type": "int",
+      "default": "",
+      "optionalArray": []
+    },
+    "description": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "age": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "1 month",
+        "6 months",
+        " 1 year",
+        "2 years",
+        "3 years",
+        "4 years",
+        "5+ years"
+      ]
+    },
+    "usage": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "never used",
+        "used once",
+        "light usage",
+        "normal usage",
+        "heavy usage"
+      ]
+    },
+    "condition": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "excellent",
+        "good",
+        "average",
+        "poor"
+      ]
+    },
+    "location": {
+      "type": "location",
+      "default": "",
+      "optionalArray": []
+    }
+  },
+  "childIDs": [],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-26T19:22:32.705Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-26T19:22:32.705Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67bf6a095ee7ca20a89ccc2c"
+  },
+  "parentID": "67beb63a43cd530c89aa9f0a",
+  "name": "home decor & accents",
+  "desc": "description",
+  "icon": "",
+  "banner": "",
+  "image": "",
+  "fields": {
+    "title": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_images": {
+      "type": "image",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_number": {
+      "type": "int",
+      "default": "",
+      "optionalArray": [],
+      "secureInput": true
+    },
+    "brand": {
+      "type": "text",
+      "default": "",
+      "optionalArray": [],
+      "isOptional": true
+    },
+    "price": {
+      "type": "int",
+      "default": "",
+      "optionalArray": []
+    },
+    "description": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "age": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "1 month",
+        "6 months",
+        " 1 year",
+        "2 years",
+        "3 years",
+        "4 years",
+        "5+ years"
+      ]
+    },
+    "usage": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "never used",
+        "used once",
+        "light usage",
+        "normal usage",
+        "heavy usage"
+      ]
+    },
+    "condition": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "excellent",
+        "good",
+        "average",
+        "poor"
+      ]
+    },
+    "location": {
+      "type": "location",
+      "default": "",
+      "optionalArray": []
+    }
+  },
+  "childIDs": [],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-26T19:22:49.678Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-26T19:22:49.678Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67bf6a1a5ee7ca20a89ccc32"
+  },
+  "parentID": "67beb63a43cd530c89aa9f0a",
+  "name": "garden & outdoor",
+  "desc": "description",
+  "icon": "",
+  "banner": "",
+  "image": "",
+  "fields": {
+    "title": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_images": {
+      "type": "image",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_number": {
+      "type": "int",
+      "default": "",
+      "optionalArray": [],
+      "secureInput": true
+    },
+    "brand": {
+      "type": "text",
+      "default": "",
+      "optionalArray": [],
+      "isOptional": true
+    },
+    "price": {
+      "type": "int",
+      "default": "",
+      "optionalArray": []
+    },
+    "description": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "age": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "1 month",
+        "6 months",
+        " 1 year",
+        "2 years",
+        "3 years",
+        "4 years",
+        "5+ years"
+      ]
+    },
+    "usage": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "never used",
+        "used once",
+        "light usage",
+        "normal usage",
+        "heavy usage"
+      ]
+    },
+    "condition": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "excellent",
+        "good",
+        "average",
+        "poor"
+      ]
+    },
+    "location": {
+      "type": "location",
+      "default": "",
+      "optionalArray": []
+    }
+  },
+  "childIDs": [],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-26T19:23:06.539Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-26T19:23:06.539Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67bf6a2e5ee7ca20a89ccc3a"
+  },
+  "parentID": "67beb63a43cd530c89aa9f0a",
+  "name": "lamps & lighting",
+  "desc": "description",
+  "icon": "",
+  "banner": "",
+  "image": "",
+  "fields": {
+    "title": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_images": {
+      "type": "image",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_number": {
+      "type": "int",
+      "default": "",
+      "optionalArray": [],
+      "secureInput": true
+    },
+    "brand": {
+      "type": "text",
+      "default": "",
+      "optionalArray": [],
+      "isOptional": true
+    },
+    "price": {
+      "type": "int",
+      "default": "",
+      "optionalArray": []
+    },
+    "description": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "age": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "1 month",
+        "6 months",
+        " 1 year",
+        "2 years",
+        "3 years",
+        "4 years",
+        "5+ years"
+      ]
+    },
+    "usage": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "never used",
+        "used once",
+        "light usage",
+        "normal usage",
+        "heavy usage"
+      ]
+    },
+    "condition": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "excellent",
+        "good",
+        "average",
+        "poor"
+      ]
+    },
+    "location": {
+      "type": "location",
+      "default": "",
+      "optionalArray": []
+    }
+  },
+  "childIDs": [],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-26T19:23:26.837Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-26T19:23:26.837Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67bf6a375ee7ca20a89ccc40"
+  },
+  "parentID": "67beb63a43cd530c89aa9f0a",
+  "name": "house keeping",
+  "desc": "description",
+  "icon": "",
+  "banner": "",
+  "image": "",
+  "fields": {
+    "title": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_images": {
+      "type": "image",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_number": {
+      "type": "int",
+      "default": "",
+      "optionalArray": [],
+      "secureInput": true
+    },
+    "brand": {
+      "type": "text",
+      "default": "",
+      "optionalArray": [],
+      "isOptional": true
+    },
+    "price": {
+      "type": "int",
+      "default": "",
+      "optionalArray": []
+    },
+    "description": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "age": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "1 month",
+        "6 months",
+        " 1 year",
+        "2 years",
+        "3 years",
+        "4 years",
+        "5+ years"
+      ]
+    },
+    "usage": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "never used",
+        "used once",
+        "light usage",
+        "normal usage",
+        "heavy usage"
+      ]
+    },
+    "condition": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "excellent",
+        "good",
+        "average",
+        "poor"
+      ]
+    },
+    "location": {
+      "type": "location",
+      "default": "",
+      "optionalArray": []
+    }
+  },
+  "childIDs": [],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-26T19:23:35.799Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-26T19:23:35.799Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67bf6a425ee7ca20a89ccc48"
+  },
+  "parentID": "67beb63a43cd530c89aa9f0a",
+  "name": "kitchen & dining",
+  "desc": "description",
+  "icon": "",
+  "banner": "",
+  "image": "",
+  "fields": {
+    "title": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_images": {
+      "type": "image",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_number": {
+      "type": "int",
+      "default": "",
+      "optionalArray": [],
+      "secureInput": true
+    },
+    "brand": {
+      "type": "text",
+      "default": "",
+      "optionalArray": [],
+      "isOptional": true
+    },
+    "price": {
+      "type": "int",
+      "default": "",
+      "optionalArray": []
+    },
+    "description": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "age": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "1 month",
+        "6 months",
+        " 1 year",
+        "2 years",
+        "3 years",
+        "4 years",
+        "5+ years"
+      ]
+    },
+    "usage": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "never used",
+        "used once",
+        "light usage",
+        "normal usage",
+        "heavy usage"
+      ]
+    },
+    "condition": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "excellent",
+        "good",
+        "average",
+        "poor"
+      ]
+    },
+    "location": {
+      "type": "location",
+      "default": "",
+      "optionalArray": []
+    }
+  },
+  "childIDs": [],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-26T19:23:46.316Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-26T19:23:46.316Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67bf6a4b5ee7ca20a89ccc4e"
+  },
+  "parentID": "67beb63a43cd530c89aa9f0a",
+  "name": "cookware",
+  "desc": "description",
+  "icon": "",
+  "banner": "",
+  "image": "",
+  "fields": {
+    "title": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_images": {
+      "type": "image",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_number": {
+      "type": "int",
+      "default": "",
+      "optionalArray": [],
+      "secureInput": true
+    },
+    "brand": {
+      "type": "text",
+      "default": "",
+      "optionalArray": [],
+      "isOptional": true
+    },
+    "price": {
+      "type": "int",
+      "default": "",
+      "optionalArray": []
+    },
+    "description": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "age": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "1 month",
+        "6 months",
+        " 1 year",
+        "2 years",
+        "3 years",
+        "4 years",
+        "5+ years"
+      ]
+    },
+    "usage": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "never used",
+        "used once",
+        "light usage",
+        "normal usage",
+        "heavy usage"
+      ]
+    },
+    "condition": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "excellent",
+        "good",
+        "average",
+        "poor"
+      ]
+    },
+    "location": {
+      "type": "location",
+      "default": "",
+      "optionalArray": []
+    }
+  },
+  "childIDs": [],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-26T19:23:55.636Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-26T19:23:55.636Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67bf6a565ee7ca20a89ccc54"
+  },
+  "parentID": "67beb63a43cd530c89aa9f0a",
+  "name": "bakeware",
+  "desc": "description",
+  "icon": "",
+  "banner": "",
+  "image": "",
+  "fields": {
+    "title": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_images": {
+      "type": "image",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_number": {
+      "type": "int",
+      "default": "",
+      "optionalArray": [],
+      "secureInput": true
+    },
+    "brand": {
+      "type": "text",
+      "default": "",
+      "optionalArray": [],
+      "isOptional": true
+    },
+    "price": {
+      "type": "int",
+      "default": "",
+      "optionalArray": []
+    },
+    "description": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "age": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "1 month",
+        "6 months",
+        " 1 year",
+        "2 years",
+        "3 years",
+        "4 years",
+        "5+ years"
+      ]
+    },
+    "usage": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "never used",
+        "used once",
+        "light usage",
+        "normal usage",
+        "heavy usage"
+      ]
+    },
+    "condition": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "excellent",
+        "good",
+        "average",
+        "poor"
+      ]
+    },
+    "location": {
+      "type": "location",
+      "default": "",
+      "optionalArray": []
+    }
+  },
+  "childIDs": [],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-26T19:24:06.988Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-26T19:24:06.988Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67bf6a5e5ee7ca20a89ccc5c"
+  },
+  "parentID": "67beb63a43cd530c89aa9f0a",
+  "name": "tableware",
+  "desc": "description",
+  "icon": "",
+  "banner": "",
+  "image": "",
+  "fields": {
+    "title": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_images": {
+      "type": "image",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_number": {
+      "type": "int",
+      "default": "",
+      "optionalArray": [],
+      "secureInput": true
+    },
+    "brand": {
+      "type": "text",
+      "default": "",
+      "optionalArray": [],
+      "isOptional": true
+    },
+    "price": {
+      "type": "int",
+      "default": "",
+      "optionalArray": []
+    },
+    "description": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "age": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "1 month",
+        "6 months",
+        " 1 year",
+        "2 years",
+        "3 years",
+        "4 years",
+        "5+ years"
+      ]
+    },
+    "usage": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "never used",
+        "used once",
+        "light usage",
+        "normal usage",
+        "heavy usage"
+      ]
+    },
+    "condition": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "excellent",
+        "good",
+        "average",
+        "poor"
+      ]
+    },
+    "location": {
+      "type": "location",
+      "default": "",
+      "optionalArray": []
+    }
+  },
+  "childIDs": [],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-26T19:24:14.854Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-26T19:24:14.854Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67bf6a6a5ee7ca20a89ccc62"
+  },
+  "parentID": "67beb63a43cd530c89aa9f0a",
+  "name": "container & storage",
+  "desc": "description",
+  "icon": "",
+  "banner": "",
+  "image": "",
+  "fields": {
+    "title": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_images": {
+      "type": "image",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_number": {
+      "type": "int",
+      "default": "",
+      "optionalArray": [],
+      "secureInput": true
+    },
+    "brand": {
+      "type": "text",
+      "default": "",
+      "optionalArray": [],
+      "isOptional": true
+    },
+    "price": {
+      "type": "int",
+      "default": "",
+      "optionalArray": []
+    },
+    "description": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "age": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "1 month",
+        "6 months",
+        " 1 year",
+        "2 years",
+        "3 years",
+        "4 years",
+        "5+ years"
+      ]
+    },
+    "usage": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "never used",
+        "used once",
+        "light usage",
+        "normal usage",
+        "heavy usage"
+      ]
+    },
+    "condition": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "excellent",
+        "good",
+        "average",
+        "poor"
+      ]
+    },
+    "location": {
+      "type": "location",
+      "default": "",
+      "optionalArray": []
+    }
+  },
+  "childIDs": [],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-26T19:24:26.079Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-26T19:24:26.079Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67bf6a735ee7ca20a89ccc68"
+  },
+  "parentID": "67beb63a43cd530c89aa9f0a",
+  "name": "others",
+  "desc": "description",
+  "icon": "",
+  "banner": "",
+  "image": "",
+  "fields": {
+    "title": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_images": {
+      "type": "image",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_number": {
+      "type": "int",
+      "default": "",
+      "optionalArray": [],
+      "secureInput": true
+    },
+    "brand": {
+      "type": "text",
+      "default": "",
+      "optionalArray": [],
+      "isOptional": true
+    },
+    "price": {
+      "type": "int",
+      "default": "",
+      "optionalArray": []
+    },
+    "description": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "age": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "1 month",
+        "6 months",
+        " 1 year",
+        "2 years",
+        "3 years",
+        "4 years",
+        "5+ years"
+      ]
+    },
+    "usage": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "never used",
+        "used once",
+        "light usage",
+        "normal usage",
+        "heavy usage"
+      ]
+    },
+    "condition": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "excellent",
+        "good",
+        "average",
+        "poor"
+      ]
+    },
+    "location": {
+      "type": "location",
+      "default": "",
+      "optionalArray": []
+    }
+  },
+  "childIDs": [],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-26T19:24:35.834Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-26T19:24:35.834Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67bf6bbe5ee7ca20a89cce1f"
+  },
+  "name": "industrial equipments",
+  "desc": "description",
+  "icon": "https://firebasestorage.googleapis.com/v0/b/dealdome-12a90.firebasestorage.app/o/icons%2Ffactory.svg?alt=media&token=e81a22dc-d82e-48da-9b26-614e081edad3",
+  "banner": "",
+  "image": "",
+  "fields": {},
+  "childIDs": [
+    {
+      "$oid": "67bf6bf55ee7ca20a89cce99"
+    },
+    {
+      "$oid": "67bf73c95ee7ca20a89cd15d"
+    }
+  ],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-26T19:30:06.450Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-26T20:05:56.145Z"
+  },
+  "__v": 4
+},
+{
+  "_id": {
+    "$oid": "67bf6bf55ee7ca20a89cce99"
+  },
+  "parentID": "67bf6bbe5ee7ca20a89cce1f",
+  "name": "measuring & layout tools",
+  "desc": "description",
+  "icon": "",
+  "banner": "",
+  "image": "",
+  "fields": {},
+  "childIDs": [
+    {
+      "$oid": "67bf6d4d5ee7ca20a89ccef2"
+    },
+    {
+      "$oid": "67bf707f5ee7ca20a89ccfe8"
+    },
+    {
+      "$oid": "67bf73695ee7ca20a89cd061"
+    },
+    {
+      "$oid": "67bf737a5ee7ca20a89cd067"
+    },
+    {
+      "$oid": "67bf73895ee7ca20a89cd06f"
+    },
+    {
+      "$oid": "67bf738f5ee7ca20a89cd075"
+    }
+  ],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-26T19:31:01.655Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-26T20:03:27.943Z"
+  },
+  "__v": 6
+},
+{
+  "_id": {
+    "$oid": "67bf6d4d5ee7ca20a89ccef2"
+  },
+  "parentID": "67bf6bf55ee7ca20a89cce99",
+  "name": "ruler",
+  "desc": "description",
+  "icon": "",
+  "banner": "",
+  "image": "",
+  "fields": {
+    "title": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_images": {
+      "type": "image",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_number": {
+      "type": "int",
+      "default": "",
+      "optionalArray": [],
+      " secureInput": true
+    },
+    "brand": {
+      "type": "text",
+      "default": "",
+      "optionalArray": [],
+      "isOptional": true
+    },
+    "legth_in_cm_or_mm": {
+      "type": "text",
+      "default": "",
+      "optionalArray": [],
+      "isOptional": true
+    },
+    "price": {
+      "type": "int",
+      "default": "",
+      "optionalArray": []
+    },
+    "description": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "age": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "1 month",
+        "6 months",
+        "1 year",
+        "2 years",
+        "3 years",
+        "4 years",
+        "5+ years"
+      ]
+    },
+    "usage": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "never used",
+        "used once",
+        "light usage",
+        "normal usage",
+        "heavy usage"
+      ]
+    },
+    "condition": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "excellent",
+        "good",
+        "average",
+        "poor"
+      ]
+    },
+    "location": {
+      "type": "location",
+      "default": "",
+      "optionalArray": []
+    }
+  },
+  "childIDs": [],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-26T19:36:45.443Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-26T19:36:45.443Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67bf707f5ee7ca20a89ccfe8"
+  },
+  "parentID": "67bf6bf55ee7ca20a89cce99",
+  "name": "caliper",
+  "desc": "description",
+  "icon": "",
+  "banner": "",
+  "image": "",
+  "fields": {
+    "title": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_images": {
+      "type": "image",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_number": {
+      "type": "int",
+      "default": "",
+      "optionalArray": [],
+      "secureInput": true
+    },
+    "brand": {
+      "type": "text",
+      "default": "",
+      "optionalArray": [],
+      "isOptional": true
+    },
+    "legth_in_cm_or_mm": {
+      "type": "text",
+      "default": "",
+      "optionalArray": [],
+      "isOptional": true
+    },
+    "price": {
+      "type": "int",
+      "default": "",
+      "optionalArray": []
+    },
+    "description": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "age": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "1 month",
+        "6 months",
+        "1 year",
+        "2 years",
+        "3 years",
+        "4 years",
+        "5+ years"
+      ]
+    },
+    "usage": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "never used",
+        "used once",
+        "light usage",
+        "normal usage",
+        "heavy usage"
+      ]
+    },
+    "condition": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "excellent",
+        "good",
+        "average",
+        "poor"
+      ]
+    },
+    "location": {
+      "type": "location",
+      "default": "",
+      "optionalArray": []
+    }
+  },
+  "childIDs": [],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-26T19:50:23.524Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-26T19:50:23.524Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67bf73695ee7ca20a89cd061"
+  },
+  "parentID": "67bf6bf55ee7ca20a89cce99",
+  "name": "measuring tape",
+  "desc": "description",
+  "icon": "",
+  "banner": "",
+  "image": "",
+  "fields": {
+    "title": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_images": {
+      "type": "image",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_number": {
+      "type": "int",
+      "default": "",
+      "optionalArray": [],
+      "secureInput": true
+    },
+    "brand": {
+      "type": "text",
+      "default": "",
+      "optionalArray": [],
+      "isOptional": true
+    },
+    "legth_in_cm_or_mm": {
+      "type": "text",
+      "default": "",
+      "optionalArray": [],
+      "isOptional": true
+    },
+    "price": {
+      "type": "int",
+      "default": "",
+      "optionalArray": []
+    },
+    "description": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "age": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "1 month",
+        "6 months",
+        "1 year",
+        "2 years",
+        "3 years",
+        "4 years",
+        "5+ years"
+      ]
+    },
+    "usage": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "never used",
+        "used once",
+        "light usage",
+        "normal usage",
+        "heavy usage"
+      ]
+    },
+    "condition": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "excellent",
+        "good",
+        "average",
+        "poor"
+      ]
+    },
+    "location": {
+      "type": "location",
+      "default": "",
+      "optionalArray": []
+    }
+  },
+  "childIDs": [],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-26T20:02:49.536Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-26T20:02:49.536Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67bf737a5ee7ca20a89cd067"
+  },
+  "parentID": "67bf6bf55ee7ca20a89cce99",
+  "name": "micrometer",
+  "desc": "description",
+  "icon": "",
+  "banner": "",
+  "image": "",
+  "fields": {
+    "title": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_images": {
+      "type": "image",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_number": {
+      "type": "int",
+      "default": "",
+      "optionalArray": [],
+      "secureInput": true
+    },
+    "brand": {
+      "type": "text",
+      "default": "",
+      "optionalArray": [],
+      "isOptional": true
+    },
+    "legth_in_cm_or_mm": {
+      "type": "text",
+      "default": "",
+      "optionalArray": [],
+      "isOptional": true
+    },
+    "price": {
+      "type": "int",
+      "default": "",
+      "optionalArray": []
+    },
+    "description": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "age": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "1 month",
+        "6 months",
+        "1 year",
+        "2 years",
+        "3 years",
+        "4 years",
+        "5+ years"
+      ]
+    },
+    "usage": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "never used",
+        "used once",
+        "light usage",
+        "normal usage",
+        "heavy usage"
+      ]
+    },
+    "condition": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "excellent",
+        "good",
+        "average",
+        "poor"
+      ]
+    },
+    "location": {
+      "type": "location",
+      "default": "",
+      "optionalArray": []
+    }
+  },
+  "childIDs": [],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-26T20:03:06.681Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-26T20:03:06.681Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67bf73895ee7ca20a89cd06f"
+  },
+  "parentID": "67bf6bf55ee7ca20a89cce99",
+  "name": "thermometer",
+  "desc": "description",
+  "icon": "",
+  "banner": "",
+  "image": "",
+  "fields": {
+    "title": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_images": {
+      "type": "image",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_number": {
+      "type": "int",
+      "default": "",
+      "optionalArray": [],
+      "secureInput": true
+    },
+    "brand": {
+      "type": "text",
+      "default": "",
+      "optionalArray": [],
+      "isOptional": true
+    },
+    "legth_in_cm_or_mm": {
+      "type": "text",
+      "default": "",
+      "optionalArray": [],
+      "isOptional": true
+    },
+    "price": {
+      "type": "int",
+      "default": "",
+      "optionalArray": []
+    },
+    "description": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "age": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "1 month",
+        "6 months",
+        "1 year",
+        "2 years",
+        "3 years",
+        "4 years",
+        "5+ years"
+      ]
+    },
+    "usage": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "never used",
+        "used once",
+        "light usage",
+        "normal usage",
+        "heavy usage"
+      ]
+    },
+    "condition": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "excellent",
+        "good",
+        "average",
+        "poor"
+      ]
+    },
+    "location": {
+      "type": "location",
+      "default": "",
+      "optionalArray": []
+    }
+  },
+  "childIDs": [],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-26T20:03:21.573Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-26T20:03:21.573Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67bf73c95ee7ca20a89cd15d"
+  },
+  "parentID": "67bf6bbe5ee7ca20a89cce1f",
+  "name": "construction & engineering tools",
+  "desc": "description",
+  "icon": "",
+  "banner": "",
+  "image": "",
+  "fields": {},
+  "childIDs": [
+    {
+      "$oid": "67bf74655ee7ca20a89cd38f"
+    },
+    {
+      "$oid": "67bf74755ee7ca20a89cd3e6"
+    },
+    {
+      "$oid": "67bf74875ee7ca20a89cd3ec"
+    },
+    {
+      "$oid": "67bf748f5ee7ca20a89cd3f4"
+    },
+    {
+      "$oid": "67bf74a35ee7ca20a89cd3fa"
+    },
+    {
+      "$oid": "67bf74ab5ee7ca20a89cd400"
+    },
+    {
+      "$oid": "67bf74cc5ee7ca20a89cd465"
+    },
+    {
+      "$oid": "67bf750c5ee7ca20a89cd5e9"
+    }
+  ],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-26T20:04:25.912Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-26T20:09:48.800Z"
+  },
+  "__v": 8
+},
+{
+  "_id": {
+    "$oid": "67bf74655ee7ca20a89cd38f"
+  },
+  "parentID": "67bf73c95ee7ca20a89cd15d",
+  "name": "rebar locator",
+  "desc": "description",
+  "icon": "",
+  "banner": "",
+  "image": "",
+  "fields": {
+    "title": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_images": {
+      "type": "image",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_number": {
+      "type": "int",
+      "default": "",
+      "optionalArray": [],
+      "secureInput": true
+    },
+    "brand": {
+      "type": "text",
+      "default": "",
+      "optionalArray": [],
+      "isOptional": true
+    },
+    "legth_in_cm_or_mm": {
+      "type": "text",
+      "default": "",
+      "optionalArray": [],
+      "isOptional": true
+    },
+    "price": {
+      "type": "int",
+      "default": "",
+      "optionalArray": []
+    },
+    "description": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "age": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "1 month",
+        "6 months",
+        "1 year",
+        "2 years",
+        "3 years",
+        "4 years",
+        "5+ years"
+      ]
+    },
+    "usage": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "never used",
+        "used once",
+        "light usage",
+        "normal usage",
+        "heavy usage"
+      ]
+    },
+    "condition": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "excellent",
+        "good",
+        "average",
+        "poor"
+      ]
+    },
+    "location": {
+      "type": "location",
+      "default": "",
+      "optionalArray": []
+    }
+  },
+  "childIDs": [],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-26T20:07:01.108Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-26T20:07:01.108Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67bf74755ee7ca20a89cd3e6"
+  },
+  "parentID": "67bf73c95ee7ca20a89cd15d",
+  "name": "capilar",
+  "desc": "description",
+  "icon": "",
+  "banner": "",
+  "image": "",
+  "fields": {
+    "title": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_images": {
+      "type": "image",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_number": {
+      "type": "int",
+      "default": "",
+      "optionalArray": [],
+      "secureInput": true
+    },
+    "brand": {
+      "type": "text",
+      "default": "",
+      "optionalArray": [],
+      "isOptional": true
+    },
+    "legth_in_cm_or_mm": {
+      "type": "text",
+      "default": "",
+      "optionalArray": [],
+      "isOptional": true
+    },
+    "price": {
+      "type": "int",
+      "default": "",
+      "optionalArray": []
+    },
+    "description": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "age": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "1 month",
+        "6 months",
+        "1 year",
+        "2 years",
+        "3 years",
+        "4 years",
+        "5+ years"
+      ]
+    },
+    "usage": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "never used",
+        "used once",
+        "light usage",
+        "normal usage",
+        "heavy usage"
+      ]
+    },
+    "condition": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "excellent",
+        "good",
+        "average",
+        "poor"
+      ]
+    },
+    "location": {
+      "type": "location",
+      "default": "",
+      "optionalArray": []
+    }
+  },
+  "childIDs": [],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-26T20:07:17.432Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-26T20:07:17.432Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67bf74875ee7ca20a89cd3ec"
+  },
+  "parentID": "67bf73c95ee7ca20a89cd15d",
+  "name": "heavy equipment parts",
+  "desc": "description",
+  "icon": "",
+  "banner": "",
+  "image": "",
+  "fields": {
+    "title": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_images": {
+      "type": "image",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_number": {
+      "type": "int",
+      "default": "",
+      "optionalArray": [],
+      "secureInput": true
+    },
+    "brand": {
+      "type": "text",
+      "default": "",
+      "optionalArray": [],
+      "isOptional": true
+    },
+    "legth_in_cm_or_mm": {
+      "type": "text",
+      "default": "",
+      "optionalArray": [],
+      "isOptional": true
+    },
+    "price": {
+      "type": "int",
+      "default": "",
+      "optionalArray": []
+    },
+    "description": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "age": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "1 month",
+        "6 months",
+        "1 year",
+        "2 years",
+        "3 years",
+        "4 years",
+        "5+ years"
+      ]
+    },
+    "usage": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "never used",
+        "used once",
+        "light usage",
+        "normal usage",
+        "heavy usage"
+      ]
+    },
+    "condition": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "excellent",
+        "good",
+        "average",
+        "poor"
+      ]
+    },
+    "location": {
+      "type": "location",
+      "default": "",
+      "optionalArray": []
+    }
+  },
+  "childIDs": [],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-26T20:07:35.592Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-26T20:07:35.592Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67bf748f5ee7ca20a89cd3f4"
+  },
+  "parentID": "67bf73c95ee7ca20a89cd15d",
+  "name": "light equipment parts",
+  "desc": "description",
+  "icon": "",
+  "banner": "",
+  "image": "",
+  "fields": {
+    "title": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_images": {
+      "type": "image",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_number": {
+      "type": "int",
+      "default": "",
+      "optionalArray": [],
+      "secureInput": true
+    },
+    "brand": {
+      "type": "text",
+      "default": "",
+      "optionalArray": [],
+      "isOptional": true
+    },
+    "legth_in_cm_or_mm": {
+      "type": "text",
+      "default": "",
+      "optionalArray": [],
+      "isOptional": true
+    },
+    "price": {
+      "type": "int",
+      "default": "",
+      "optionalArray": []
+    },
+    "description": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "age": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "1 month",
+        "6 months",
+        "1 year",
+        "2 years",
+        "3 years",
+        "4 years",
+        "5+ years"
+      ]
+    },
+    "usage": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "never used",
+        "used once",
+        "light usage",
+        "normal usage",
+        "heavy usage"
+      ]
+    },
+    "condition": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "excellent",
+        "good",
+        "average",
+        "poor"
+      ]
+    },
+    "location": {
+      "type": "location",
+      "default": "",
+      "optionalArray": []
+    }
+  },
+  "childIDs": [],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-26T20:07:43.680Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-26T20:07:43.680Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67bf74a35ee7ca20a89cd3fa"
+  },
+  "parentID": "67bf73c95ee7ca20a89cd15d",
+  "name": "concrete rebound hammer",
+  "desc": "description",
+  "icon": "",
+  "banner": "",
+  "image": "",
+  "fields": {
+    "title": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_images": {
+      "type": "image",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_number": {
+      "type": "int",
+      "default": "",
+      "optionalArray": [],
+      "secureInput": true
+    },
+    "brand": {
+      "type": "text",
+      "default": "",
+      "optionalArray": [],
+      "isOptional": true
+    },
+    "legth_in_cm_or_mm": {
+      "type": "text",
+      "default": "",
+      "optionalArray": [],
+      "isOptional": true
+    },
+    "price": {
+      "type": "int",
+      "default": "",
+      "optionalArray": []
+    },
+    "description": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "age": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "1 month",
+        "6 months",
+        "1 year",
+        "2 years",
+        "3 years",
+        "4 years",
+        "5+ years"
+      ]
+    },
+    "usage": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "never used",
+        "used once",
+        "light usage",
+        "normal usage",
+        "heavy usage"
+      ]
+    },
+    "condition": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "excellent",
+        "good",
+        "average",
+        "poor"
+      ]
+    },
+    "location": {
+      "type": "location",
+      "default": "",
+      "optionalArray": []
+    }
+  },
+  "childIDs": [],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-26T20:08:03.915Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-26T20:08:03.915Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67bf74cc5ee7ca20a89cd465"
+  },
+  "parentID": "67bf73c95ee7ca20a89cd15d",
+  "name": "other",
+  "desc": "description",
+  "icon": "",
+  "banner": "",
+  "image": "",
+  "fields": {
+    "title": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_images": {
+      "type": "image",
+      "default": "",
+      "optionalArray": []
+    },
+    "add_number": {
+      "type": "int",
+      "default": "",
+      "optionalArray": [],
+      "secureInput": true
+    },
+    "brand": {
+      "type": "text",
+      "default": "",
+      "optionalArray": [],
+      "isOptional": true
+    },
+    "legth_in_cm_or_mm": {
+      "type": "text",
+      "default": "",
+      "optionalArray": [],
+      "isOptional": true
+    },
+    "price": {
+      "type": "int",
+      "default": "",
+      "optionalArray": []
+    },
+    "description": {
+      "type": "text",
+      "default": "",
+      "optionalArray": []
+    },
+    "age": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "1 month",
+        "6 months",
+        "1 year",
+        "2 years",
+        "3 years",
+        "4 years",
+        "5+ years"
+      ]
+    },
+    "usage": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "never used",
+        "used once",
+        "light usage",
+        "normal usage",
+        "heavy usage"
+      ]
+    },
+    "condition": {
+      "type": "dropdown",
+      "default": "",
+      "optionalArray": [
+        "excellent",
+        "good",
+        "average",
+        "poor"
+      ]
+    },
+    "location": {
+      "type": "location",
+      "default": "",
+      "optionalArray": []
+    }
+  },
+  "childIDs": [],
+  "children": [],
+  "createdAt": {
+    "$date": "2025-02-26T20:08:44.822Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-26T20:08:44.822Z"
+  },
+  "__v": 0
+}]

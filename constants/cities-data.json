@@ -1,0 +1,261 @@
+{
+  "United Arab Emirates": {
+    "Abu Dhabi": {
+      "cities": {
+        "Abu Dhabi": {
+          "areas": [
+            "Al Bateen",
+            "Al Khalidiyah",
+            "Al Muroor",
+            "Al Mushrif",
+            "Al Reem Island",
+            "Al Wahda",
+            "Khalifa City",
+            "Mohammed Bin Zayed City",
+            "Saadiyat Island",
+            "Yas Island",
+            "Mussafah",
+            "Al Bahia",
+            "Shakhbout City",
+            "Al Shamkha",
+            "Al Maqtaa",
+            "Al Raha Beach",
+            "Al Falah",
+            "Al Shawamekh",
+            "Al Wathba",
+            "Al Mafraq",
+            "Al Samha"
+          ]
+        },
+        "Al Ain": {
+          "areas": [
+            "Al Jimi",
+            "Al Mutawaa",
+            "Al Qattara",
+            "Al Foah",
+            "Al Hili",
+            "Al Kuwaitat",
+            "Al Markhaniya",
+            "Zakher"
+          ]
+        },
+        "Madinat Zayed": {
+          "areas": ["Al Dhafra", "Bida Zayed"]
+        },
+        "Ruwais": {
+          "areas": [
+            "Al Ruwais",
+            "Ghayathi",
+            "Delma Island",
+            "Sir Bani Yas Island"
+          ]
+        }
+      }
+    },
+    "Dubai": {
+      "cities": {
+        "Dubai": {
+          "areas": [
+            "Al Barsha",
+            "Al Fahidi",
+            "Al Garhoud",
+            "Al Karama",
+            "Al Nahda",
+            "Al Qusais",
+            "Al Quoz",
+            "Al Rashidiya",
+            "Al Satwa",
+            "Al Warqa",
+            "Arabian Ranches",
+            "Bluewaters Island",
+            "Business Bay",
+            "Deira",
+            "Discovery Gardens",
+            "Downtown Dubai",
+            "Dubai Festival City",
+            "DIFC",
+            "Dubai Internet City",
+            "Dubai Investment Park",
+            "Dubai Marina",
+            "Dubai Media City",
+            "Dubai Silicon Oasis",
+            "Dubai South",
+            "Emirates Hills",
+            "International City",
+            "Jebel Ali",
+            "Jumeirah",
+            "Jumeirah Beach Residence (JBR)",
+            "Jumeirah Golf Estates",
+            "Jumeirah Islands",
+            "Jumeirah Lakes Towers (JLT)",
+            "Mirdif",
+            "Motor City",
+            "Palm Jebel Ali",
+            "Palm Jumeirah",
+            "The Greens",
+            "The Lakes",
+            "The Meadows",
+            "The Springs",
+            "The Villa",
+            "Umm Suqeim"
+          ]
+        },
+        "Hatta": {
+          "areas": ["Hatta"]
+        }
+      }
+    },
+    "Sharjah": {
+      "cities": {
+        "Sharjah": {
+          "areas": [
+            "Abu Shagara",
+            "Al Azra",
+            "Al Badayer",
+            "Al Fisht",
+            "Al Ghubaiba",
+            "Al Jubail",
+            "Al Khan",
+            "Al Layyah",
+            "Al Majaz",
+            "Al Mamzar",
+            "Al Nahda",
+            "Al Nasserya",
+            "Al Qasba",
+            "Al Qasimia",
+            "Al Rahmaniya",
+            "Al Ramla",
+            "Al Rifa'a",
+            "Al Sabkha",
+            "Al Sajaa",
+            "Al Taawun",
+            "Al Yarmook",
+            "Bu Tina",
+            "Halwan",
+            "Maysaloon",
+            "Muweilah",
+            "Rolla",
+            "Samnan",
+            "Sharqan",
+            "University City",
+            "Wasit"
+          ]
+        },
+        "Khor Fakkan": {
+          "areas": ["Al Mudifi", "Al Muntazah", "Al Qadisiya"]
+        },
+        "Kalba": {
+          "areas": ["Al Ghayl", "Al Hiyar", "Khor Kalba"]
+        }
+      }
+    },
+    "Ajman": {
+      "cities": {
+        "Ajman": {
+          "areas": [
+            "Ajman Industrial Area",
+            "Ajman Marina",
+            "Ajman Uptown",
+            "Al Bustan",
+            "Al Hamidiya",
+            "Al Jurf",
+            "Al Mowaihat",
+            "Al Nakhil",
+            "Al Nuaimiya",
+            "Al Rashidiya",
+            "Al Rawda",
+            "Al Rumaila",
+            "Al Sawan",
+            "Al Zahra",
+            "Emirates City",
+            "Helio",
+            "Mushairif"
+          ]
+        },
+        "Masfout": {
+          "areas": ["Masfout"]
+        },
+        "Manama": {
+          "areas": ["Manama"]
+        }
+      }
+    },
+    "Umm Al Quwain": {
+      "cities": {
+        "Umm Al Quwain": {
+          "areas": [
+            "Al Abraq",
+            "Al Haditha",
+            "Al Hawiyah",
+            "Al Khor",
+            "Al Maidan",
+            "Al Raas",
+            "Al Salamah",
+            "Al Surrah",
+            "Al Yarmouk",
+            "Al Ramlah",
+            "Al Shati",
+            "Al Sowaihat",
+            "Al Humrah",
+            "Al Aahad",
+            "Al Duhaisah",
+            "Al Rashidiyah",
+            "Al Suhaylah",
+            "Al Yarmouk",
+            "Al Zorah"
+          ]
+        },
+        "Falaj Al Mualla": {
+          "areas": ["Falaj Al Mualla"]
+        }
+      }
+    },
+    "Ras Al Khaimah": {
+      "cities": {
+        "Ras Al Khaimah": {
+          "areas": [
+            "Al Dhait",
+            "Al Hamra",
+            "Al Jazirah Al Hamra",
+            "Al Nakheel",
+            "Al Qusaidat",
+            "Al Rams",
+            "Al Seer",
+            "Al Uraibi",
+            "Al Zahra",
+            "Dafan Al Khor",
+            "Dafan Al Nakheel",
+            "Julphar",
+            "Khuzam",
+            "Ma'arid",
+            "Sidroh"
+          ]
+        }
+      }
+    },
+    "Fujairah": {
+      "cities": {
+        "Fujairah": {
+          "areas": [
+            "Al Faseel",
+            "Al Ghurfa",
+            "Al Hilal",
+            "Al Mahatta",
+            "Al Muntazah",
+            "Al Rashidiya",
+            "Al Rumailah",
+            "Al Sharq",
+            "Dibba Al Fujairah",
+            "Gurfah",
+            "Kalba",
+            "Merashid",
+            "Qidfa",
+            "Rughaylat",
+            "Sakamkam",
+            "Yabsa"
+          ]
+        }
+      }
+    }
+  }
+}

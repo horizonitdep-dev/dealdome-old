@@ -1,0 +1,460 @@
+@import 'tailwindcss';
+
+@config '../tailwind.config.ts';
+
+/*
+  The default border color has changed to `currentcolor` in Tailwind CSS v4,
+  so we've added these compatibility styles to make sure everything still
+  looks the same as it did with Tailwind CSS v3.
+
+  If we ever want to remove these styles, we need to add an explicit border
+  color utility to any element that depends on these defaults.
+*/
+@layer base {
+
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200, currentcolor);
+  }
+}
+
+@utility space-0 {
+  /* Dynamic spacers for padding and margins */
+  --space: 0px;
+}
+
+@utility space-1 {
+  --space: 4px;
+}
+
+@utility space-2 {
+  --space: 8px;
+}
+
+@utility space-3 {
+  --space: 12px;
+}
+
+@utility space-4 {
+  --space: 16px;
+}
+
+@utility space-5 {
+  --space: 24px;
+}
+
+@utility space-6 {
+  --space: 32px;
+}
+
+@utility space-7 {
+  --space: 40px;
+}
+
+@utility space-8 {
+  --space: 48px;
+}
+
+@utility space-9 {
+  --space: 56px;
+}
+
+@utility p-dynamic {
+  /* Dynamic spacing classes */
+  padding: var(--space);
+}
+
+@utility px-dynamic {
+  padding-left: var(--space);
+  padding-right: var(--space);
+}
+
+@utility py-dynamic {
+  padding-top: var(--space);
+  padding-bottom: var(--space);
+}
+
+@utility m-dynamic {
+  margin: var(--space);
+}
+
+@utility mx-dynamic {
+  margin-left: var(--space);
+  margin-right: var(--space);
+}
+
+@utility my-dynamic {
+  margin-top: var(--space);
+  margin-bottom: var(--space);
+}
+
+@utility gap-dynamic {
+  gap: var(--space);
+}
+
+@layer utilities {
+
+  /* app/globals.css */
+  @font-face {
+    font-family: 'SF Pro Display';
+    src: url('/fonts/sf-pro-regular.otf') format('opentype');
+    font-weight: 400;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: 'SF Pro Display';
+    src: url('/fonts/sf-pro-medium.otf') format('opentype');
+    font-weight: 500;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: 'SF Pro Display';
+    src: url('/fonts/sf-pro-semibold.otf') format('opentype');
+    font-weight: 600;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: 'SF Pro Display';
+    src: url('/fonts/SF-Pro-Display-SemiboldItalic.otf') format('opentype');
+    font-weight: 600;
+    font-display: swap;
+    font-style: italic;
+  }
+
+  @font-face {
+    font-family: 'SF Pro Display';
+    src: url('/fonts/sf-pro-bold.otf') format('opentype');
+    font-weight: 700;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: 'Song Myung';
+    src: url('/fonts/songMyung-regular.ttf') format('truetype');
+    font-weight: 400;
+    font-display: swap;
+  }
+
+  :root {
+    --font-sf-pro: 'SF Pro Display', sans-serif;
+    --font-song-myung: 'Song Myung', sans-serif;
+    background-color: #fff;
+  }
+}
+
+
+@layer base {
+  :root {
+    --background: 255 100% 100%;
+    /* White */
+    --foreground: 240 10% 3.9%;
+    --card: 255 100% 100%;
+    /* White */
+    --card-foreground: 240 10% 3.9%;
+    --popover: 255 100% 100%;
+    /* White */
+    --popover-foreground: 240 10% 3.9%;
+
+    /* Primary Blues */
+    --primary-10: rgb(232 238 255);
+    /* #E8EEFF (corrected from your commented #F3F5FF) */
+    --primary-20: rgb(219 229 254);
+    /* #DBE5FE */
+    --primary-30: rgb(193 210 254);
+    /* #C1D2FE */
+    --primary-40: rgb(143 174 252);
+    /* #8FAEFC */
+    --primary-50: rgb(100 142 249);
+    /* #648EF9 */
+    --primary-60: rgb(67 117 244);
+    /* #4375F4 */
+    --primary-70: rgb(41 96 236);
+    /* #2960EC */
+    --primary-80: rgb(23 79 223);
+    /* #174FDF */
+    --primary-90: rgb(10 65 204);
+    /* #0A41CC */
+    --primary-100: rgb(3 53 180);
+    /* #0335B4 */
+    --primary: #4A5CFF;
+    /* #0335B4 */
+
+    /* Secondary Colors */
+    --secondary-10: rgb(225 225 225);
+    /* #E1E1E1 */
+    --secondary-20: rgb(161 161 161);
+    /* #A1A1A1 */
+    --secondary-30: #505050;
+    /* ##505050 */
+    --secondary-40: #2E2E2E;
+    /* #2E2E2E*/
+
+    /* Gradients */
+    --grad-10: linear-gradient(90deg, #BCF9E9, #EF7FDB);
+    --grad-20: linear-gradient(90deg, #61F4FF, #AAFED0);
+    --grad-30: linear-gradient(90deg, #CDFF61, #F2B9FB);
+    --grad-verified-user: linear-gradient(90deg, #C2EF68, #DDE553);
+
+    /* Muted, Accent, and Others */
+    --muted: var(--secondary-20);
+    --muted-foreground: var(--secondary-40);
+    --accent: var(--secondary-30);
+    --accent-foreground: var(--primary-100);
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: #E1E1E1;
+    --input: #E1E1E1;
+    --ring: var(--primary-60);
+
+    /* Gutter Spacing [fixed margin top and bottom between elements] */
+
+    --gutter-default: 32px;
+    --gutter-condensed: 16px;
+    --gutter-spacious: 48px;
+
+    /* Spatial Ratios [Between Elements] */
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 16px;
+    --space-5: 24px;
+    --space-6: 32px;
+    --space-7: 40px;
+    --space-8: 48px;
+    --space-9: 56px;
+    --space-10: 64px;
+
+
+    /* Spacers [spacing used for grid or layout] */
+    --spacer-0: 0px;
+    --spacer-1: 4px;
+    --spacer-2: 8px;
+    --spacer-3: 16px;
+    --spacer-4: 24px;
+    --spacer-5: 32px;
+    --spacer-6: 40px;
+    /* Chart Colors */
+    --chart-1: var(--primary-60);
+    --chart-2: var(--primary-70);
+    --chart-3: var(--primary-80);
+    --chart-4: var(--secondary-10);
+    --chart-5: var(--secondary-40);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 35 35 35;
+    /* #232323 */
+    --foreground: 255 255 255;
+    /* White */
+    --card: 35 35 35;
+    /* #232323 */
+    --card-foreground: 255 255 255;
+    /* White */
+    --popover: 35 35 35;
+    /* #232323 */
+    --popover-foreground: 255 255 255;
+    /* White */
+    --primary: var(--primary-100);
+    --primary-foreground: var(--secondary-10);
+    --secondary: var(--secondary-30);
+    --secondary-foreground: var(--secondary-10);
+    --muted: var(--secondary-30);
+    --muted-foreground: var(--primary-40);
+    --accent: var(--secondary-30);
+    --accent-foreground: var(--primary-10);
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: var(--secondary-10);
+    --border: var(--border);
+    --input: var(--input);
+    --ring: var(--primary-80);
+    --chart-1: var(--grad-10);
+    --chart-2: var(--grad-20);
+    --chart-3: var(--grad-30);
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground min-w-[300px];
+  }
+}
+
+@layer utilities {
+
+  /* Base styles */
+  body {
+    font-family: var(--font-sf-pro);
+    font-weight: 400;
+    /* outline: 1px solid green; */
+  }
+
+  .songMyung {
+    font-family: var(--font-song-myung);
+  }
+
+  /* Font weight classes */
+  .font-light {
+    font-weight: 300 !important;
+  }
+
+  .font-regular {
+    font-weight: 400 !important;
+  }
+
+  .font-medium {
+    font-weight: 500 !important;
+  }
+
+  .font-semi-bold {
+    font-weight: 600 !important;
+  }
+
+  .font-bold {
+    font-weight: 700 !important;
+  }
+
+  /* Text style classes */
+  .text-h1 {
+    font-size: 18px;
+    line-height: 24px;
+  }
+
+  .text-h2 {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .text-h3 {
+    font-size: 14px;
+    line-height: 24px;
+  }
+
+  .text-h4 {
+    font-size: 12px;
+    line-height: 24px;
+  }
+
+  .text-subtitle1 {
+    font-size: 18px;
+    line-height: 24px;
+  }
+
+  .text-subtitle2 {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .text-body1 {
+    font-size: 14px;
+    line-height: 24px;
+  }
+
+  .bg-verified-user {
+    background: rgb(194, 239, 104);
+    background: linear-gradient(90deg,
+        rgba(194, 239, 104, 1) 73%,
+        rgba(221, 229, 83, 1) 95%);
+  }
+
+  .bg-featured {
+    background: rgb(163, 172, 255);
+    background: linear-gradient(90deg,
+        rgba(163, 172, 255, 1) 25%,
+        rgba(255, 74, 192, 1) 75%);
+  }
+
+  /* Optional: HTML tag styles */
+  h1 {
+    @apply text-h1;
+  }
+
+  h2 {
+    @apply text-h2;
+  }
+
+  h3 {
+    @apply text-h3;
+  }
+
+  h4 {
+    @apply text-h4;
+  }
+
+  p {
+    @apply text-body1;
+  }
+
+  .gutter-default {
+    @apply mt-(--gutter-default) mb-(--gutter-default);
+  }
+
+  .gutter-condensed {
+    @apply mt-(--gutter-condensed) mb-(--gutter-condensed);
+  }
+
+  .gutter-spacious {
+    @apply mt-(--gutter-spacious) mb-(--gutter-spacious);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
